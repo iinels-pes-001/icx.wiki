@@ -21,7 +21,7 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 
 ## [1. iCX ]
 
-* 1.1 Descrição e requisitos do projetos
+* 1.1 Descrição e requisitos do projeto
 * 1.2 Como executar o projeto
 * 1.3 Como utilizar o projeto
 * 1.4 Como adicionar novas funcionalidades ao projeto
@@ -42,8 +42,6 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 ## [4. Histórico de versões]
 
 * 4.1 iCX v1.0.0
-* 4.2 iCX v2.0.0
-* 4.3 iCX v2.1.0
 
 <!-- Links -->
 
