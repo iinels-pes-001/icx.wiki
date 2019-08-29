@@ -1,4 +1,4 @@
-<img align="right" hspace="20" src="https://img.shields.io/badge/ICX-v1.0.0-green.svg?style=flat-square"/>
+<img align="right" hspace="20" src="https://img.shields.io/badge/ICX-v1.0.0-orange.svg?style=flat-square"/>
 
 # iCX - Caixa Comportamental
 
@@ -55,11 +55,5 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 [Git + VSCode]: https://code.visualstudio.com/docs/editor/versioncontrol
 [Python]: https://www.python.org/
 
-
-[1. iCX ]: 
-
 [Home]: https://github.com/iinels-pes-001/imc/wiki/Home
-[1. iMC - Exercício 1]: https://github.com/iinels-pes-001/imc/wiki/1.-iMC
-[2. Funções do módulo imc]: https://github.com/iinels-pes-001/imc/wiki/2.-Fun%C3%A7%C3%B5es-do-m%C3%B3dulo-imc
-[3. Diagramas]: https://github.com/iinels-pes-001/imc/wiki/3.-Diagramas
-[4. Histórico de versões]: https://github.com/iinels-pes-001/imc/wiki/4.-Histórico-de-Versões
+
