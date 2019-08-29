@@ -1,4 +1,4 @@
-[Home]  |  [1. iMC - Exercício 1]  |  [2. Funções do módulo imc] | [3. Diagramas] | [4. Histórico de versões]
+[Home]  |  [1. iCX ]  |  [2. Funções do módulo icx] | [3. Diagramas] | [4. Histórico de versões]
 
 <!--Links-->
 
