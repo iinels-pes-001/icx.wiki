@@ -19,7 +19,7 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 - :video_game: [Git + VSCode] 
 - :snake: [Python]
 
-## [1. iCX ]
+## [1. iCX]
 
 * 1.1 ~~Descrição e requisitos do projeto~~
 * 1.2 ~~Como executar o projeto~~
@@ -54,4 +54,5 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 [Python]: https://www.python.org/
 
 [Home]: https://github.com/iinels-pes-001/imc/wiki/Home
+[1. iCX]: https://github.com/iinels-pes-001/icx/wiki/1.-iCX
 
