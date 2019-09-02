@@ -48,4 +48,5 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 [1. iCX]: https://github.com/iinels-pes-001/icx/wiki/1.-iCX
 
 [5. atas de Reuniões]: #
-
+ <p align="justify"> 30/08/2019 - Primeiro contato com o cliente: Foi realizada a coleta de informações sobre os requisitos para a construção do sistema, adaptação do _hardware_ e proposta de interface. Nessa reunião, estava presente apenas o gerente de produto. 
+ <p align="justify"> 30/08/2019 - Reunião do grupo: Foi realizada a apresentação dos requisitos. Posteriormente, a equipe realizou um _brainstorm_ das possíveis funcionalidades da caixa comportamental, elencou os problemas e delegou as atribuições da equipe.
