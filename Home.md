@@ -25,23 +25,14 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 * 1.2 ~~Como executar o projeto~~
 * 1.3 ~~Como utilizar o projeto~~
 * 1.4 ~~Como adicionar novas funcionalidades ao projeto~~
- 
-## [2. Funções do módulo icx]
 
-* 2.1 ~~calcular_indice_massa_corporal~~
-* 2.2 ~~is_muito_abaixo_peso~~
-* 2.3 ~~is_abaixo_peso~~
-* 2.4 ~~is_peso_normal~~
-* 2.5 ~~is_acima_peso~~
-* 2.6 ~~is_muito_acima_peso~~
+## [2. Diagramas]
 
-## [3. Diagramas]
+* 2.1 ~~BPMN~~
 
-* 3.1 ~~BPMN~~
+## [3. Histórico de versões]
 
-## [4. Histórico de versões]
-
-* 4.1 ~~iCX v1.0.0~~
+* 3.1 ~~iCX v1.0.0~~
 
 <!-- Links -->
 
@@ -56,5 +47,5 @@ Essa wiki é dedicada a tarefa "CAIXA COMPORTAMENTAL DO RAMON" da disciplina "Fu
 [Home]: https://github.com/iinels-pes-001/imc/wiki/Home
 [1. iCX]: https://github.com/iinels-pes-001/icx/wiki/1.-iCX
 
-[5. atas deReuniões]: #
+[5. atas de Reuniões]: #
 
